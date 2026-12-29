@@ -4,19 +4,12 @@ clothup.magazine의 브랜드 이야기 카드뉴스와 본문을 Claude로 만�
 
 ## 설치 (Claude Code)
 
-이 저장소에 초대받은 GitHub 계정이 필요합니다.
-
-1. 터미널에서 GitHub에 로그인합니다. 한 번만 하면 됩니다.
-
-       gh auth login
-       gh auth setup-git
-
-2. Claude Code를 열고 두 줄을 차례로 입력합니다.
+1. Claude Code를 열고 두 줄을 차례로 입력합니다.
 
        /plugin marketplace add Null0RM/clothup-skills
        /plugin install clothup-brand-story@clothup-skills
 
-3. 새 대화에서 "○○ 브랜드로 카드뉴스 만들어줘"라고 합니다. 브랜드 원고가 있으면 함께 줍니다.
+2. 새 대화에서 "○○ 브랜드로 카드뉴스 만들어줘"라고 합니다. 브랜드 원고가 있으면 함께 줍니다.
 
 ## 설치 (claude.ai, 데스크톱 앱)
 
@@ -36,6 +29,7 @@ Claude Code는 자동 업데이트가 꺼져 있습니다. `/plugin`의 Marketpl
 
 ## 지킬 것
 
-- 이 저장소는 비공개로 둡니다. 브랜드의 사진과 내부 피드백이 들어 있습니다.
+- 이 저장소는 누구나 볼 수 있습니다. 공개하면 안 되는 자료는 넣지 않습니다.
+- 예시 카드 속 사진과 로고의 권리는 각 브랜드와 원저작자에게 있습니다. 가져다 쓰지 않습니다.
 - 남의 사진은 올리는 사람이 허락을 챙기고 출처를 적습니다.
 - 계정, 비밀번호, 손님 정보는 넣지 않습니다.
